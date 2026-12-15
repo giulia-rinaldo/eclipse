@@ -21,5 +21,5 @@ Created as part of *Introduction to Information Design* at Aalto University, Oct
 5. **Aesthetics.** A black-and-white visual language inspired by the two protagonists: the Sun and the Moon.
 6. **Development.** HTML, CSS and JavaScript.
 
-
+ 
 ### Available on desktop.
